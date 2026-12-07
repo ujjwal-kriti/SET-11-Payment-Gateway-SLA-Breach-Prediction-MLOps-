@@ -1,0 +1,1 @@
+numpy\npandas\nscikit-learn\njoblib\nmlflow\nprefect\nfastapi\nuvicorn\nrequests\npytest\nreportlab\n
